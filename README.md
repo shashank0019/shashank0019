@@ -1,4 +1,3 @@
-
 # 👋 Hi, I'm Shashank C A
 
 
@@ -19,7 +18,7 @@ I'm a Software Developer with hands-on experience in full-stack development thro
 
 ## 🌐 Connect With Me
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://shashank-portpolio-dkrjrwqh9-shashank0019s-projects.vercel.app/))
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://shashank-portpolio.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shashank0019)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shashank-c-a-313876315/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shashank.ca156@gmail.com)
@@ -77,6 +76,8 @@ I'm a Software Developer with hands-on experience in full-stack development thro
 - Contributed to frontend and backend integration for workflow-related features.
 - Collaborated with developers to build and maintain web application modules.
 
+🎓 **Certificate:** [Samsung PRISM Program – Virtual Internship, Jul 2025 – Jan 2026 (Worklet: Workflow Management System, Certificate ID: 25TS18CITB49065)](https://drive.google.com/file/d/1RDUCqrZsUb6JI5sLn-GCvt_Ume8bAJbF/view?usp=sharing)
+
 
 ### Software Development Engineer (SDE) Intern
 **Algorithms Software Engineering Academy** | September 2026 – Present
@@ -93,7 +94,7 @@ I'm a Software Developer with hands-on experience in full-stack development thro
 **February 2026 – May 2026**
 
 - Worked on the Karunada-Vanya wildlife education and alert application.
-- Developed application screens and features using Flutter, Firebase, OpenStreetMap, and Gemini AI.
+- Developed application screens and features using Kotlin, Android Studio, Firebase, OpenStreetMap, and Gemini AI.
 - Integrated Firebase Authentication, Cloud Firestore, and Firebase Storage.
 - Contributed to wildlife alerts, image management, reporting, and location-based features.
 
@@ -121,7 +122,7 @@ I'm a Software Developer with hands-on experience in full-stack development thro
 - Developed a mobile application focused on wildlife education, reporting, and alerts.
 - Integrated Firebase services for authentication, data storage, and image management.
 - Implemented location-based features and Gemini AI integration.
-- **Tech Stack:** Flutter, Firebase, OpenStreetMap, Gemini AI.
+- **Tech Stack:** Kotlin, Android Studio, Firebase, OpenStreetMap, Gemini AI.
 - **GitHub:** [Karunada-Vanya](https://github.com/shashank0019/IntershipPro)
 
 ### 4. Dream Events – Event Management and Booking Platform
@@ -146,18 +147,24 @@ I'm a Software Developer with hands-on experience in full-stack development thro
 - Data Structures and Algorithms Using Java — Infosys Springboard
 - Machine Learning Foundation Certification — Infosys Springboard
 - Generative AI with LLMs — GUVI
+- Samsung PRISM Program, Virtual Internship (Workflow Management System) — [View certificate](https://drive.google.com/file/d/1RDUCqrZsUb6JI5sLn-GCvt_Ume8bAJbF/view?usp=sharing)
 
 ---
+
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shashank0019&show_icons=true&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=shashank0019&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shashank0019&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+</p>
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=shashank0019&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shashank0019&layout=compact&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=shashank0019&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
+
 
 ## 🎯 Career Goal
 
