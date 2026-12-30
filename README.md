@@ -68,6 +68,19 @@ I'm a Software Developer with hands-on experience in full-stack development thro
 
 ## 💼 Experience
 
+### Software Development Engineer (SDE) Intern
+**Algorithms Software Engineering Academy** | September 2026 – Present
+
+- Strengthening Java programming, Data Structures and Algorithms, and problem-solving skills.
+- Practicing daily coding exercises and improving logical thinking through problem visualization and implementation.
+- Following a structured approach: understanding problems, developing brute-force solutions, implementing code, and optimizing logic.
+- Learning SQL and practicing database concepts, queries, joins, subqueries, aggregate functions, and functions using Microsoft SQL Server.
+- Maintaining separate GitHub repositories for independent Java DSA and SQL practice.
+
+🔗 **[Java DSA & Algorithms – Coding Practice](https://github.com/shashank0019/Java-DSA-Algorithms)**
+
+🔗 **[SQL – Database Query Practice](https://github.com/shashank0019/Learn_sql_Algorithms)**
+
 ### Software Developer Intern — Samsung R&D Institute Bangalore
 **July 2025 – January 2026**
 
@@ -79,15 +92,6 @@ I'm a Software Developer with hands-on experience in full-stack development thro
 🎓 **Certificate:** [Samsung PRISM Program – Virtual Internship, Jul 2025 – Jan 2026 (Worklet: Workflow Management System, Certificate ID: 25TS18CITB49065)](https://drive.google.com/file/d/1RDUCqrZsUb6JI5sLn-GCvt_Ume8bAJbF/view?usp=sharing)
 
 
-### Software Development Engineer (SDE) Intern
-**Algorithms Software Engineering Academy** | September 2026 – Present
-
-- Strengthening Java programming, Data Structures and Algorithms, and problem-solving skills.
-- Practicing daily coding exercises and improving logical thinking through problem visualization and implementation.
-- Following a structured approach: understanding problems, developing brute-force solutions, implementing code, and optimizing logic.
-- Maintaining a separate repository for independent Java and DSA practice.
-
-🔗 **[Java DSA & Algorithms – Coding Practice](https://github.com/shashank0019/Java-DSA-Algorithms)**
 
 
 ### Android App Developer Intern — Mind Matrix
